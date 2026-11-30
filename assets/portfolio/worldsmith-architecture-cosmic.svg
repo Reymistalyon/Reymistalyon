@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="720" viewBox="0 0 760 720" role="img" aria-labelledby="title description">
+  <title id="title">WorldSmith architecture and trust boundaries</title>
+  <desc id="description">Learner code goes from the editor to a browser worker. Scene commands return to the main thread for rendering and goal checks. AI requests cross a separate boundary to the Render-hosted Python server, which calls Gemini and validates the reply before returning it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="m1 1 8 4-8 4" fill="none" stroke="#9171BD" stroke-width="1.4"/></marker>
+    <linearGradient id="back" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080910"/><stop offset="1" stop-color="#131021"/></linearGradient>
+  </defs>
+  <rect width="760" height="720" rx="13" fill="url(#back)"/>
+  <g fill="none" stroke="#584378" stroke-width="1.5">
+    <rect x="24" y="24" width="712" height="296" rx="10"/>
+    <rect x="24" y="387" width="712" height="168" rx="10"/>
+    <rect x="24" y="623" width="712" height="72" rx="10"/>
+    <rect x="505" y="110" width="204" height="115" rx="8" stroke="#9171BD" stroke-dasharray="6 4"/>
+  </g>
+  <g fill="none" stroke="#9171BD" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M225 145H505"/>
+    <path d="M505 206H370V246"/>
+    <path d="M385 320V387" marker-start="url(#arrow)"/>
+    <path d="M385 555V623" marker-start="url(#arrow)"/>
+  </g>
+  <g font-family="monospace" fill="#c4acdf" font-size="23" font-weight="700">
+    <text x="47" y="64">BROWSER</text>
+    <text x="47" y="427">RENDER / DOCKER</text>
+    <text x="47" y="667">GEMINI API</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#E8E6ED" font-size="25" font-weight="650">
+    <text x="47" y="152">CodeMirror</text>
+    <text x="527" y="151">Web Worker</text>
+    <text x="47" y="274">Three.js scene + deterministic goals</text>
+    <text x="47" y="472">Python HTTP server · request and reply checks</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#b3aabd" font-size="21">
+    <text x="47" y="191">Main thread</text>
+    <text x="527" y="184">Learner code</text>
+    <text x="273" y="130">Code</text>
+    <text x="279" y="198">Scene commands</text>
+    <text x="406" y="360">AI input ↔ checked reply</text>
+    <text x="47" y="518">Coach · Prompt · Forge</text>
+    <text x="406" y="597">Server API key · HTTPS</text>
+    <text x="490" y="667">External provider</text>
+  </g>
+</svg>

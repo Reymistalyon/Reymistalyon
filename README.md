@@ -6,7 +6,7 @@ I’m a fourth-year Computer Engineering student at the **Azerbaijan State Unive
 
 <a id="01--worldsmith"></a>
 
-## ![01 / WorldSmith](assets/portfolio/worldsmith-showcase.svg)
+## ![01 / WorldSmith](assets/portfolio/worldsmith-cosmic.svg)
 
 **Browser-based game development and learning prototype**<br>
 `Hackathon prototype · live demo` `NeuroBridge AI Hackathon 2026 · Team Gametrigger`
@@ -15,12 +15,12 @@ WorldSmith helps beginners learn game development by writing code and immediatel
 
 <a href="https://worldsmith.onrender.com/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio/worldsmith-editor.webp">
-    <img src="assets/portfolio/worldsmith-demo.webp" width="100%" alt="WorldSmith walkthrough showing the home screen, code editing, a completed 3D lesson, Coach feedback from the scripted mock provider, and interface style switching.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio/worldsmith-showcase-still.webp">
+    <img src="assets/portfolio/worldsmith-demo.webp?v=walkthrough-20261201" width="100%" alt="WorldSmith walkthrough showing the home screen, code editing, a completed 3D lesson, scripted Coach feedback, style switching, and placement of a Forge object from the scripted test provider.">
   </picture>
 </a>
 
-*Recorded from the running app. Coach feedback uses the repository’s scripted mock provider. Click the animation to open the live app.*
+*Recorded in a local WorldSmith build with WebGL. The Coach and Forge use the repository’s scripted test provider. Click the animation to open the live app.*
 
 **My contribution** · I focused on integrating Google Gemini and connecting AI workflows to the web platform. The [official submission](https://neurobridge.si/projects/sub_2jk2ir6phmsh) lists me as a developer. The feature walkthrough, architecture, and excerpts below describe team work. Individual implementation commits attributable to me have not been independently identified.
 
@@ -28,7 +28,7 @@ WorldSmith helps beginners learn game development by writing code and immediatel
 
 ### Architecture
 
-<img src="assets/portfolio/worldsmith-architecture-hollow.svg" width="760" alt="WorldSmith data flow. CodeMirror sends learner code to a browser worker. Scene commands return to the main thread for Three.js rendering and deterministic goal checks. AI requests go to a same-origin Python server on Render, which calls Gemini over HTTPS and validates replies.">
+<img src="assets/portfolio/worldsmith-architecture-cosmic.svg" width="760" alt="WorldSmith data flow. CodeMirror sends learner code to a browser worker. Scene commands return to the main thread for Three.js rendering and deterministic goal checks. AI requests go to a same-origin Python server on Render, which calls Gemini over HTTPS and validates replies.">
 
 - **Code to scene.** CodeMirror supplies learner JavaScript to a Web Worker. The worker runs it with a scene-command API and returns structured commands. The main thread checks commands, rebuilds the Three.js scene, and evaluates the lesson’s goal predicates. A run that exceeds 1.5 seconds after starting is terminated. [Worker and runner](https://github.com/Game-Trigger/worldsmith/blob/a90f867a8a368811b387375de4ccf152a1f6acf4/toprak/src.html#L2141-L2245)
 - **AI at the server boundary.** The same-origin Python HTTP server handles Coach, Prompt, and Forge requests. It bounds and parses JSON input before routing it. Coach checks reply shape, stage, goal consistency, and possible solution leakage. Prompt checks generated scene code against its command rules. Forge validates model parts before the browser renders or places them. [API contract](https://github.com/Game-Trigger/worldsmith/blob/a90f867a8a368811b387375de4ccf152a1f6acf4/toprak/shared/api-contract.md)
@@ -56,7 +56,7 @@ const allDone = m.goals.every((g) => g.check(ctx).done);
 
 <a id="02--green-ai"></a>
 
-## ![02 / Green AI](assets/portfolio/green-ai-showcase.svg)
+## ![02 / Green AI](assets/portfolio/green-ai-cosmic.svg)
 
 **AI-powered shopping assistant for the Bravo Supermarket challenge**<br>
 `Hackathon finalist · Team Green Portal · May 2026`
@@ -65,9 +65,9 @@ The team prototype explored personalized shopping assistance, nutrition and prod
 
 **My contribution** · I worked on conversational AI integration using the Google Gemini API. In his [Bravo AI write-up](https://github.com/T1mmine/T1mmine/blob/797c36516b2e87aeec2ff1e056641991c09ce148/README.md), my teammate describes a Flutter client with FastAPI, PostgreSQL, and self-hosted Ollama. The available records leave how his stack related to my Gemini work unresolved.
 
-<img src="assets/portfolio/green-portal-event.webp" width="560" alt="Team Green Portal together at the PASHA Hackathon, in front of the Bravo event backdrop.">
+<img src="assets/portfolio/green-ai-demo.webp" width="100%" alt="Green AI prototype showing genuine Flutter storefront, product catalog, and shopping cart screens captured locally.">
 
-*Team Green Portal at PASHA Hackathon 6.0.*
+*Screenshots from the local Flutter prototype using built-in demo data. External services were unavailable in this capture.*
 
 [Official PASHA Hackathon website](https://www.pashahackathon.az/en)
 
