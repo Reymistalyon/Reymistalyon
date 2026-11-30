@@ -37,6 +37,25 @@ Our team built a hackathon prototype for the Bravo Supermarket business challeng
 
 [Official PASHA Hackathon 6.0 website](https://www.pashahackathon.az/en)
 
+### NeuroBridge AI Hackathon 2026
+
+**October 2026 | Team Gametrigger**
+
+**Project:** WorldSmith — AI-Assisted Game Development & Learning Platform
+
+Our team built a browser-based prototype to make game development more accessible through AI-guided learning.
+
+**Project features:**
+
+- Interactive 3D environment with an integrated code editor.
+- Socratic AI Coach and AI-powered 3D object generation.
+- Server-side AI processing.
+- Interactive learning objectives with deterministic goal validation.
+
+**My contribution:** I worked on integrating Google Gemini and connecting AI capabilities to the interactive web platform.
+
+[Live prototype](https://worldsmith.onrender.com/) · [Original GitHub repository](https://github.com/Game-Trigger/worldsmith) · [Official NeuroBridge project listing](https://neurobridge.si/projects/sub_2jk2ir6phmsh) · [Participation certificate](https://neurobridge.si/c/NB26-JQY7-EK6G)
+
 ## Current focus
 
 I’m refreshing my technical foundations through practical security projects, with an emphasis on testing, reproducibility, and clear reporting. My first planned project is a Python CLI that compares saved network inventory snapshots from an authorized lab or synthetic fixtures.
