@@ -65,9 +65,9 @@ The team prototype explored personalized shopping assistance, nutrition and prod
 
 **My contribution** · I worked on conversational AI integration using the Google Gemini API. In his [Bravo AI write-up](https://github.com/T1mmine/T1mmine/blob/797c36516b2e87aeec2ff1e056641991c09ce148/README.md), my teammate describes a Flutter client with FastAPI, PostgreSQL, and self-hosted Ollama. The available records leave how his stack related to my Gemini work unresolved.
 
-<img src="assets/portfolio/green-ai-demo.webp" width="100%" alt="Green AI prototype showing genuine Flutter storefront, product catalog, and shopping cart screens captured locally.">
+<img src="assets/portfolio/green-ai-demo.webp?v=bravo-animation" width="100%" alt="Animated Bravo AI prototype showing the storefront, branch-aware deals, product catalog, and shopping cart across three phone screens.">
 
-*Screenshots from the local Flutter prototype using built-in demo data. External services were unavailable in this capture.*
+*Bravo AI prototype recording by [Toprak Sümer](https://github.com/T1mmine), Team Green Portal.*
 
 [Official PASHA Hackathon website](https://www.pashahackathon.az/en)
 
