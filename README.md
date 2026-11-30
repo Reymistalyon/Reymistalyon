@@ -1,4 +1,4 @@
-<img src="assets/portfolio/header.svg" width="100%" alt="Senan Azemmedov — Web Security / Network Security / AI Security — Computer Engineering Student">
+<img src="assets/portfolio/header-hollow.svg" width="100%" alt="Senan Azemmedov — Web Security / Network Security / AI Security — Computer Engineering Student">
 
 I’m a fourth-year Computer Engineering student at the **Azerbaijan State University of Economics (UNEC)** with a **91/100 GPA**. I’m seeking **cybersecurity internships** and building practical projects in web application security, penetration testing, network security, and AI security. I’ve completed MilliSec’s Red Team Training and practiced across 35+ TryHackMe rooms.
 
@@ -26,7 +26,7 @@ WorldSmith helps beginners learn game development by writing code and immediatel
 
 ### Architecture
 
-<img src="assets/portfolio/worldsmith-architecture.svg" width="760" alt="WorldSmith data flow. CodeMirror sends learner code to a browser worker. Scene commands return to the main thread for Three.js rendering and deterministic goal checks. AI requests go to a same-origin Python server on Render, which calls Gemini over HTTPS and validates replies.">
+<img src="assets/portfolio/worldsmith-architecture-hollow.svg" width="760" alt="WorldSmith data flow. CodeMirror sends learner code to a browser worker. Scene commands return to the main thread for Three.js rendering and deterministic goal checks. AI requests go to a same-origin Python server on Render, which calls Gemini over HTTPS and validates replies.">
 
 - **Code to scene.** CodeMirror supplies learner JavaScript to a Web Worker. The worker runs it with a scene-command API and returns structured commands. The main thread checks commands, rebuilds the Three.js scene, and evaluates the lesson’s goal predicates. A run that exceeds 1.5 seconds after starting is terminated. [Worker and runner](https://github.com/Game-Trigger/worldsmith/blob/a90f867a8a368811b387375de4ccf152a1f6acf4/toprak/src.html#L2141-L2245)
 - **AI at the server boundary.** The same-origin Python HTTP server handles Coach, Prompt, and Forge requests. It bounds and parses JSON input before routing it. Coach checks reply shape, stage, goal consistency, and possible solution leakage. Prompt checks generated scene code against its command rules. Forge validates model parts before the browser renders or places them. [API contract](https://github.com/Game-Trigger/worldsmith/blob/a90f867a8a368811b387375de4ccf152a1f6acf4/toprak/shared/api-contract.md)

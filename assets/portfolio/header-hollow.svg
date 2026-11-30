@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img" aria-labelledby="title desc">
+  <title id="title">Senan Azemmedov</title>
+  <desc id="desc">Computer Engineering Student. Web Security, Network Security, and AI Security.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="352" rx="16"/></clipPath>
+    <radialGradient id="violet" cx="79%" cy="47%" r="58%">
+      <stop stop-color="#3e2359"/><stop offset=".48" stop-color="#170e24"/><stop offset="1" stop-color="#08070c"/>
+    </radialGradient>
+    <linearGradient id="line"><stop stop-color="#9f72d5"/><stop offset="1" stop-color="#9f72d5" stop-opacity="0"/></linearGradient>
+    <radialGradient id="void"><stop stop-color="#08060d"/><stop offset=".76" stop-color="#0a0711"/><stop offset="1" stop-color="#211033"/></radialGradient>
+    <pattern id="grain" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dac9f3" opacity=".13"/></pattern>
+  </defs>
+  <style>
+    .orbit { transform-origin: 941px 176px; animation: drift 42s linear infinite; }
+    @keyframes drift { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="352" fill="url(#violet)"/>
+    <rect width="1200" height="352" fill="url(#grain)" opacity=".45"/>
+    <path d="M0 301q193-31 342-5t348 12 255-12 255 9m-1200 24q184-27 345-5t368 12 264-10 223 6" fill="none" stroke="#9166c5" stroke-opacity=".38" stroke-width="1.25"/>
+    <g fill="none" stroke="#b88bf0">
+      <circle cx="941" cy="176" r="141" opacity=".28" stroke-dasharray="1 7"/>
+      <path d="M785 176H1100M941 29v294" opacity=".24" stroke-dasharray="3 7"/>
+      <circle cx="941" cy="176" r="121" opacity=".27"/>
+      <circle cx="941" cy="176" r="89" fill="url(#void)" stroke-opacity=".86" stroke-width="1.4"/>
+      <circle class="orbit" cx="941" cy="176" r="107" opacity=".7" stroke-width="2" stroke-linecap="round" stroke-dasharray="34 106 7 56 98 140 8 223"/>
+      <path d="M941 110 982 176 941 242 900 176Z" stroke-width="1.5" opacity=".75"/>
+      <path d="M941 137 966 176 941 215 916 176Z" opacity=".38"/>
+      <circle cx="941" cy="176" r="5" fill="#d9bcff" stroke="none"/>
+    </g>
+    <path d="M34 73V34h39m1093 245v39h-39" fill="none" stroke="#a682ca" stroke-width="1.6" opacity=".63"/>
+    <path d="M66 255h515" stroke="url(#line)" stroke-width="1.4"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="350.5" rx="15.25" fill="none" stroke="#71508f" stroke-opacity=".67" stroke-width="1.5"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="66" y="116" fill="#cba6f6" font-family="monospace" font-size="24" letter-spacing="3">COMPUTER ENGINEERING STUDENT</text>
+    <text x="62" y="183" fill="#f7f1ff" font-size="67" font-weight="750" letter-spacing="-1.6">SENAN AZEMMEDOV</text>
+    <text x="66" y="226" fill="#ded0ed" font-size="26" font-weight="550">Web Security / Network Security / AI Security</text>
+  </g>
+</svg>
