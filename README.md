@@ -1,77 +1,69 @@
-![Senan Azemmedov · 4th-year Computer Engineering student at UNEC · Web Security, Network Security, and AI Security](assets/banner.svg)
+<img src="assets/portfolio/header.svg" width="100%" alt="Senan Azemmedov. Web Security / Network Security / AI Security. Computer Engineering Student.">
 
-## About me
+I’m a fourth-year Computer Engineering student at the **Azerbaijan State University of Economics (UNEC)** with a **91/100 GPA**. I’m seeking **cybersecurity internships** while building practical projects in web application security, penetration testing, network security, and AI security. I completed MilliSec’s Red Team Training and previously practiced across 35+ TryHackMe rooms.
 
-I’m Senan Azemmedov, a fourth-year Computer Engineering student at the Azerbaijan State University of Economics (UNEC). I’m interested in cybersecurity, especially web application security and penetration testing.
+<a id="neurobridge-ai-hackathon-2026"></a>
 
-## Background
+## 01 / WorldSmith
 
-I successfully completed MilliSec’s Red Team Training and previously practiced across 35+ CTF-style rooms on TryHackMe.
+<img src="assets/portfolio/worldsmith-title.svg" width="100%" alt="">
 
-## Certifications
+**AI-Assisted Game Development & Learning Platform**  
+NeuroBridge AI Hackathon 2026 · October 2026 · Team Gametrigger (four members)
 
-**Red Team Operator — MilliSec**
+WorldSmith is a browser-based team prototype that helps beginners learn game development. Learners write code in an integrated editor and see the result in a Three.js scene. Programmatic checks validate learning goals, while a Socratic AI Coach guides learners through mistakes. The server also processes AI requests for 3D object generation.
 
-Certificate of Achievement · Successfully completed Red Team Training · Silver Rank  
-Issued November 25, 2025 · [Verify credential with MilliSec](https://millisec.edu.az/certificates/6GZLXZM)
+**My contribution** · I focused on integrating Google Gemini and connecting AI capabilities to the interactive web platform.
 
-Training topics included offensive security, Active Directory exploitation, lateral movement, privilege escalation, and web penetration testing.
+<a href="https://worldsmith.onrender.com/"><img src="assets/portfolio/worldsmith-editor.webp" width="100%" alt="WorldSmith lesson interface showing the Three.js scene, code editor, and learning goal panel."></a>
 
-## Hackathons & Achievements
+*Editor and scene screenshot from the shared WorldSmith repository.*
 
-### PASHA Hackathon 6.0 — Finalist
+`Three.js` `CodeMirror` `Web Workers` `Python` `Google Gemini`
 
-**May 2026 | Team Green Portal**
+[Live demo](https://worldsmith.onrender.com/) · [Original repository](https://github.com/Game-Trigger/worldsmith) · [Official project listing](https://neurobridge.si/projects/sub_2jk2ir6phmsh) · [Participation certificate](https://neurobridge.si/c/NB26-JQY7-EK6G)
 
-**Project: Green AI — AI-Powered Shopping Assistant**
+<a id="pasha-hackathon-60--finalist"></a>
 
-Our team built a hackathon prototype for the Bravo Supermarket business challenge to explore personalized shopping with AI.
+## 02 / Green AI
 
-- AI-powered shopping assistance, personalized nutrition and product recommendations, and AI-generated recipes.
-- Product discovery across supermarket branches and within stores.
-- Proposed XP-based loyalty and receipt-based rewards.
+<img src="assets/portfolio/green-ai-title.svg" width="100%" alt="">
 
-**My contribution:** I integrated AI capabilities into the prototype, including the Google Gemini API as the core conversational engine.
+**AI-Powered Shopping Assistant**  
+PASHA Hackathon 6.0 finalist · May 2026 · Team Green Portal
 
-**Achievement:** Team Green Portal advanced to the finalist stage. The original source code is no longer available.
+Our team built a prototype for the Bravo Supermarket challenge. It explored personalized shopping assistance, nutrition and product recommendations, AI-generated recipes, and product discovery across branches and in stores. The team proposed XP-based loyalty and receipt-based rewards as future features.
 
-[Official PASHA Hackathon 6.0 website](https://www.pashahackathon.az/en)
+**My contribution** · I worked on the conversational integration using the Google Gemini API. The original source code for that prototype is no longer available.
 
-### NeuroBridge AI Hackathon 2026
+<img src="assets/portfolio/green-portal-event.webp" width="100%" alt="Team photo at the PASHA Hackathon backdrop with Bravo branding.">
 
-**October 2026 | Team Gametrigger**
+*Team Green Portal at PASHA Hackathon 6.0.*
 
-**Project:** WorldSmith — AI-Assisted Game Development & Learning Platform
+[Official PASHA Hackathon website](https://www.pashahackathon.az/en)
 
-Our team built a browser-based prototype to make game development more accessible through AI-guided learning.
+## Certifications & achievements
 
-**Project features:**
+**Red Team Operator — MilliSec**  
+Certificate of Achievement · Silver Rank · Issued November 25, 2025
 
-- Interactive 3D environment with an integrated code editor.
-- Socratic AI Coach and AI-powered 3D object generation.
-- Server-side AI processing.
-- Interactive learning objectives with deterministic goal validation.
+Completed Red Team Training covering offensive security, Active Directory exploitation, lateral movement, privilege escalation, and web penetration testing.
 
-**My contribution:** I worked on integrating Google Gemini and connecting AI capabilities to the interactive web platform.
-
-[Live prototype](https://worldsmith.onrender.com/) · [Original GitHub repository](https://github.com/Game-Trigger/worldsmith) · [Official NeuroBridge project listing](https://neurobridge.si/projects/sub_2jk2ir6phmsh) · [Participation certificate](https://neurobridge.si/c/NB26-JQY7-EK6G)
-
-## Current focus
-
-I’m refreshing my technical foundations through practical security projects, with an emphasis on testing, reproducibility, and clear reporting. My first planned project is a Python CLI that compares saved network inventory snapshots from an authorized lab or synthetic fixtures.
-
-## Technical interests
-
-- Web application security, penetration testing, and vulnerability assessment
-- Network security and Python security automation
-- AI security, AI-assisted cybersecurity, and security reporting
+[Verify credential with MilliSec](https://millisec.edu.az/certificates/6GZLXZM)
 
 ## Technical foundations
 
-I’ve previously studied or practiced Python, Bash, Linux (including Kali Linux), Nmap, Burp Suite, and networking fundamentals such as HTTP.
+| Area | Study and practical exposure |
+| --- | --- |
+| Security | Web application security, OWASP Top 10, penetration testing fundamentals, networking, HTTP |
+| Tools | Linux, Kali Linux, Burp Suite, Nmap |
+| Programming | Python, Bash, Git, GitHub |
+| AI | Google Gemini API, AI integration, AI-assisted application development |
 
-![Previously studied or practiced tools: Python, Bash, Linux, Kali Linux, Nmap, and Burp Suite](assets/foundations.svg)
+## Current focus
+
+I’m strengthening my foundations through development, testing, and reproducible security reporting. **Lab Inventory Diff**, **Secure Handoff**, and **Finding Evidence Pack** are planned projects. I’m also exploring AI security and Python security automation.
 
 ## Professional links
 
-[LinkedIn](https://www.linkedin.com/in/senan-azemmedov-71b20b351/)
+[LinkedIn](https://www.linkedin.com/in/senan-azemmedov-71b20b351/) · [GitHub](https://github.com/Reymistalyon)
