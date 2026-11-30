@@ -1,4 +1,4 @@
-<img src="assets/portfolio/header-hollow.svg" width="100%" alt="Senan Azemmedov — Web Security / Network Security / AI Security — Computer Engineering Student">
+<img src="assets/portfolio/header-vortex.svg" width="100%" alt="Senan Azemmedov — Cybersecurity Student | Web Security | Network Security | AI Security">
 
 I’m a fourth-year Computer Engineering student at the **Azerbaijan State University of Economics (UNEC)** with a **91/100 GPA**. I’m seeking **cybersecurity internships** and building practical projects in web application security, penetration testing, network security, and AI security. I’ve completed MilliSec’s Red Team Training and practiced across 35+ TryHackMe rooms.
 
