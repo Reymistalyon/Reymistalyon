@@ -4,7 +4,9 @@ I’m a fourth-year Computer Engineering student at the **Azerbaijan State Unive
 
 <a id="neurobridge-ai-hackathon-2026"></a>
 
-## 01 / WorldSmith
+<a id="01--worldsmith"></a>
+
+## ![01 / WorldSmith](assets/portfolio/worldsmith-showcase.svg)
 
 **Browser-based game development and learning prototype**<br>
 `Hackathon prototype · live demo` `NeuroBridge AI Hackathon 2026 · Team Gametrigger`
@@ -14,11 +16,11 @@ WorldSmith helps beginners learn game development by writing code and immediatel
 <a href="https://worldsmith.onrender.com/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio/worldsmith-editor.webp">
-    <img src="assets/portfolio/worldsmith-local-demo.webp" width="100%" alt="Local WorldSmith recording showing the home screen, code editing, a passing 3D lesson, and Coach and Forge responses from the scripted mock provider.">
+    <img src="assets/portfolio/worldsmith-demo.webp" width="100%" alt="WorldSmith walkthrough showing the home screen, code editing, a completed 3D lesson, Coach feedback from the scripted mock provider, and interface style switching.">
   </picture>
 </a>
 
-*Recorded from the running app. Coach and Forge use the repository’s scripted mock provider in this recording. Click to open the deployed prototype.*
+*Recorded from the running app. Coach feedback uses the repository’s scripted mock provider. Click the animation to open the live app.*
 
 **My contribution** · I focused on integrating Google Gemini and connecting AI workflows to the web platform. The [official submission](https://neurobridge.si/projects/sub_2jk2ir6phmsh) lists me as a developer. The feature walkthrough, architecture, and excerpts below describe team work. Individual implementation commits attributable to me have not been independently identified.
 
@@ -52,7 +54,9 @@ const allDone = m.goals.every((g) => g.check(ctx).done);
 
 <a id="pasha-hackathon-60--finalist"></a>
 
-## 02 / Green AI
+<a id="02--green-ai"></a>
+
+## ![02 / Green AI](assets/portfolio/green-ai-showcase.svg)
 
 **AI-powered shopping assistant for the Bravo Supermarket challenge**<br>
 `Hackathon finalist · Team Green Portal · May 2026`
@@ -60,6 +64,10 @@ const allDone = m.goals.every((g) => g.check(ctx).done);
 The team prototype explored personalized shopping assistance, nutrition and product recommendations, AI-generated recipes, and product discovery. XP-based loyalty and receipt-based rewards were proposed features.
 
 **My contribution** · I worked on conversational AI integration using the Google Gemini API. In his [Bravo AI write-up](https://github.com/T1mmine/T1mmine/blob/797c36516b2e87aeec2ff1e056641991c09ce148/README.md), my teammate describes a Flutter client with FastAPI, PostgreSQL, and self-hosted Ollama. The available records leave how his stack related to my Gemini work unresolved.
+
+<img src="assets/portfolio/green-portal-event.webp" width="560" alt="Team Green Portal together at the PASHA Hackathon, in front of the Bravo event backdrop.">
+
+*Team Green Portal at PASHA Hackathon 6.0.*
 
 [Official PASHA Hackathon website](https://www.pashahackathon.az/en)
 

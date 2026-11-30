@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="title">
+  <title id="title">02 / Green AI — team project · finalist</title>
+  <defs>
+    <linearGradient id="base"><stop stop-color="#120e1b"/><stop offset="1" stop-color="#1c1423"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#be92e6"/><stop offset=".7" stop-color="#68437f"/><stop offset="1" stop-color="#41584d"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="86" rx="9" fill="url(#base)" stroke="#42334c" stroke-width="2"/>
+  <path d="M19 85h1162" fill="none" stroke="url(#rule)" stroke-width="2"/>
+  <path d="M123 25v38" stroke="#6c4c85" stroke-width="2"/>
+  <text x="31" y="58" fill="#c8a6ea" font-family="monospace" font-size="38" font-weight="700">02</text>
+  <text x="151" y="60" fill="#f4edf9" font-family="system-ui,Arial,sans-serif" font-size="49" font-weight="720" letter-spacing="-.7">Green AI</text>
+  <circle cx="1157" cy="45" r="6" fill="#95b4a2"/>
+  <text x="1136" y="54" text-anchor="end" fill="#c0d2c5" font-family="monospace" font-size="28">team project · finalist</text>
+</svg>
