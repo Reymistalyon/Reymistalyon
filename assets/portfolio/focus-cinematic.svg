@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-label="Current focus">
+  <rect width="1200" height="88" fill="#080910" rx="5"/>
+  
+  <text x="26" y="54" font-family="system-ui,Arial,sans-serif" font-size="43" font-weight="720" fill="#E8E6ED">Current focus</text>
+  
+  <path d="M26 77h1148" stroke="#382456" stroke-width="2"/>
+  <path d="M26 77h64" stroke="#9171BD" stroke-width="2"/>
+  
+</svg>

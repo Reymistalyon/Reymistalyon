@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-label="WorldSmith">
+  <rect width="1200" height="88" fill="#080910" rx="5"/>
+  <text x="26" y="49" fill="#9171BD" font-family="monospace" font-size="30">01</text>
+  <text x="91" y="54" font-family="system-ui,Arial,sans-serif" font-size="52" font-weight="720" fill="#E8E6ED">WorldSmith</text>
+  <text x="1174" y="48" text-anchor="end" font-family="monospace" font-size="23" fill="#92909E">web app · live</text>
+  <path d="M26 77h1148" stroke="#382456" stroke-width="2"/>
+  <path d="M26 77h118" stroke="#9171BD" stroke-width="2"/>
+  <path d="M1035 77h139" stroke="#283C68" stroke-width="2"/>
+</svg>
