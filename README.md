@@ -17,6 +17,26 @@ Issued November 25, 2025 · [Verify credential with MilliSec](https://millisec.e
 
 Training topics included offensive security, Active Directory exploitation, lateral movement, privilege escalation, and web penetration testing.
 
+## Hackathons & Achievements
+
+### PASHA Hackathon 6.0 — Finalist
+
+**May 2026 | Team Green Portal**
+
+**Project: Green AI — AI-Powered Shopping Assistant**
+
+Our team built a hackathon prototype for the Bravo Supermarket business challenge to explore personalized shopping with AI.
+
+- AI-powered shopping assistance, personalized nutrition and product recommendations, and AI-generated recipes.
+- Product discovery across supermarket branches and within stores.
+- Proposed XP-based loyalty and receipt-based rewards.
+
+**My contribution:** I integrated AI capabilities into the prototype, including the Google Gemini API as the core conversational engine.
+
+**Achievement:** Team Green Portal advanced to the finalist stage. The original source code is no longer available.
+
+[Official PASHA Hackathon 6.0 website](https://www.pashahackathon.az/en)
+
 ## Current focus
 
 I’m refreshing my technical foundations through practical security projects, with an emphasis on testing, reproducibility, and clear reporting. My first planned project is a Python CLI that compares saved network inventory snapshots from an authorized lab or synthetic fixtures.
